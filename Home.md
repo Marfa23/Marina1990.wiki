@@ -3,4 +3,4 @@ Welcome to the Marina1990 wiki!
 ## заголовок 
 [вотсап](https://web.whatsapp.com/)
 ![киса](https://i.ytimg.com/vi/G8sID36158I/maxresdefault.jpg)
-есть еще [вторая страница](вторая страница)
+есть еще [вторая страница](страница-2)
